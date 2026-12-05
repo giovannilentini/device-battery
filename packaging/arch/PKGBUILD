@@ -11,7 +11,7 @@ depends=('qt6-base' 'qt6-declarative' 'libplasma' 'kirigami' 'kcmutils' 'upower'
 makedepends=('cmake' 'extra-cmake-modules' 'bluez-libs')
 checkdepends=('dbus')
 source=("$_pkgname-$pkgver.tar.gz::$url/archive/refs/tags/v$pkgver.tar.gz")
-sha256sums=('00762cb6b22b3bf36cd88e2ec47e3fa2a489636d5435032e64847e91040dce9d')
+sha256sums=('fc9a7d4e48333dd21b2a51df445ddda9e0ad0125144844bd42a82dd6ab1102ed')
 
 build() {
   cmake -B build -S "$_pkgname-$pkgver" \
